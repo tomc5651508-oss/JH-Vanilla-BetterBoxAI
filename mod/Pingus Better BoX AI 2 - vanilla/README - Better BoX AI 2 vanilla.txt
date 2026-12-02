@@ -1,4 +1,8 @@
 Pingus Better BoX AI 2 - vanilla (stock IL-2 Great Battles, no Jungle Hawks)
+Update 2 Dec 2026 (evening): dogfight AI round 2. The AI no longer gives orders to a player's own flight (no
+  "disengage" calls to the player's wingman); a wingman keeps its attack target while it is within 2.5 km of it, in
+  place of a re-order every few seconds (bbai.ini key reassign_keep_m, 0 = the old behaviour). Multiplayer: hosts and
+  players need the same files.
 Update 2 Dec 2026: bbai.dll = the Jungle Hawks v2.7.3 build (WT v27.3.30). Wingmen keep clear of terrain in formation
   and break off when a player leader lands (no more belly landings beside him); a flight climbs before a steep terrain leg;
   no attack / cover / rejoin orders on the ground or in the climb-out; disengage waits while an enemy is on one of us;
