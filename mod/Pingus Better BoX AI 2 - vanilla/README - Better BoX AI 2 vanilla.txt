@@ -8,6 +8,7 @@ Update 2 Dec 2026: bbai.dll = the Jungle Hawks v2.7.3 build (WT v27.3.30). Wingm
   no attack / cover / rejoin orders on the ground or in the climb-out; disengage waits while an enemy is on one of us;
   steadier attack hand-offs; bbai_log.txt over 1 MB kept as bbai_log.old.txt. bbai.ini: the new keys added, each with
   its own switch (0 = the old behaviour). Multiplayer: hosts and players need the same files.
+Update 9 Dec 2026: updated for the IL-2 game update of 9 Dec (game build 20261204): bbai.dll and GBML.dll moved to the new build, AI unchanged.
 Update 25 Nov 2026: updated for the IL-2 game update of 25 Nov (game build 20261124): bbai.dll rebuilt for the new build
   (same AI Repair 2 plugin plus the 18 Nov fire aim fix: AI that held fire now shoots), GB Mod Loader = Dusty's GBML 1.6.0
   (GBML.dll + winmm.dll). The old files refuse to start on the new game build.
