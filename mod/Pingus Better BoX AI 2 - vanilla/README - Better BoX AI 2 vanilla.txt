@@ -1,4 +1,7 @@
 Pingus Better BoX AI 2 - vanilla (stock IL-2 Great Battles, no Jungle Hawks)
+Update 14 Dec 2026 (2.1.1): planes keep their stock names next to The 8th Airforce (a Fw 190 was labelled A6M2 Zero:
+  the 8th's flight model plugin was taken for Jungle Hawks). bbai.ini jungle_hawks = 0; AI unchanged. Multiplayer: hosts
+  and players need the same files.
 Update 2 Dec 2026 (evening): dogfight AI round 2. The AI no longer gives orders to a player's own flight (no
   "disengage" calls to the player's wingman); a wingman keeps its attack target while it is within 2.5 km of it, in
   place of a re-order every few seconds (bbai.ini key reassign_keep_m, 0 = the old behaviour). Multiplayer: hosts and
@@ -13,8 +16,8 @@ Update 25 Nov 2026: updated for the IL-2 game update of 25 Nov (game build 20261
   (same AI Repair 2 plugin plus the 18 Nov fire aim fix: AI that held fire now shoots), GB Mod Loader = Dusty's GBML 1.6.0
   (GBML.dll + winmm.dll). The old files refuse to start on the new game build.
 bbai.dll = the Jungle Hawks AI Repair 2 build (AI Repair 1 gunnery, wingman cover/handoff, chase exits, attack
-sequences, sun glare + the 150 s egress lock). bbai.ini: jungle_hawks = -1 (the JH aircraft rows, top speeds and
-flight names apply only when a JH plugin is loaded; stock rules otherwise). The JH career air starts are NOT in
+sequences, sun glare + the 150 s egress lock). bbai.ini: jungle_hawks = 0 (the JH aircraft rows, top speeds and
+flight names are off: stock names and rules). The JH career air starts are NOT in
 this folder (JH campaign files). Faction timings: countries 200-299 use the faster spread/setup set
 (in the stock game that is the Axis side), the others the slower one.
 Settings: bin\game\gbml\bbai.ini ([WT19] switches, [Flight] egress keys). Combat CSV and bbai_log.txt in gbml\.
